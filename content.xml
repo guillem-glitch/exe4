@@ -1,0 +1,760 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260416213753ITVM2R</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260416213753G8EYTO</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Inglés real</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776366126706</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mo1uizj5-4m1tcl7m1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Intención educativa</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo1uizj5-4m1tcl7m1</odePageId>
+      <odeBlockId>block-mneixy0e-nbtezkxq2</odeBlockId>
+      <blockName>Intención educativa</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo1uizj5-4m1tcl7m1</odePageId>
+          <odeBlockId>block-mneixy0e-nbtezkxq2</odeBlockId>
+          <odeIdeviceId>idevice-mneixy0e-685685y98</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta situación de aprendizaje se fundamenta en la necesidad de fomentar el aprendizaje significativo del idioma inglés mediante contextos reales y motivadores. El trabajo con las ocupaciones y figuras relevantes de la sociedad, junto con el uso del pasado simple, permite al alumnado no solo desarrollar competencias lingüísticas, sino también conocer referentes positivos, hombres y mujeres, que han contribuido al bienestar colectivo desde diferentes ámbitos profesionales.</p>
+<p>Además, el enfoque interdisciplinar, el uso de herramientas digitales (grabación de entrevistas, códigos QR) y la creación de un producto final cooperativo promueven el aprendizaje activo, la autonomía del alumnado, y la integración de las TIC como medio para comunicar y compartir el conocimiento.</p>
+<p>Esta propuesta también responde a la necesidad de trabajar la igualdad de género, visibilizando el papel de las mujeres en todos los ámbitos profesionales y fomentando valores como el respeto, la empatía y la valoración de la diversidad.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mneixy0e-685685y98","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>Esta situación de aprendizaje se fundamenta en la necesidad de fomentar el aprendizaje significativo del idioma inglés mediante contextos reales y motivadores. El trabajo con las ocupaciones y figuras relevantes de la sociedad, junto con el uso del pasado simple, permite al alumnado no solo desarrollar competencias lingüísticas, sino también conocer referentes positivos, hombres y mujeres, que han contribuido al bienestar colectivo desde diferentes ámbitos profesionales.</p>\n<p>Además, el enfoque interdisciplinar, el uso de herramientas digitales (grabación de entrevistas, códigos QR) y la creación de un producto final cooperativo promueven el aprendizaje activo, la autonomía del alumnado, y la integración de las TIC como medio para comunicar y compartir el conocimiento.</p>\n<p>Esta propuesta también responde a la necesidad de trabajar la igualdad de género, visibilizando el papel de las mujeres en todos los ámbitos profesionales y fomentando valores como el respeto, la empatía y la valoración de la diversidad.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo1uizj6-axppf4e7o</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Elementos curriculares</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo1uizj6-axppf4e7o</odePageId>
+      <odeBlockId>block-mneixy0e-iy3mg1za8</odeBlockId>
+      <blockName>Elementos curriculares</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo1uizj6-axppf4e7o</odePageId>
+          <odeBlockId>block-mneixy0e-iy3mg1za8</odeBlockId>
+          <odeIdeviceId>idevice-mneixy0e-octelxl8j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Esta situación de aprendizaje contribuye especialmente al desarrollo de las siguientes<strong> competencias clave</strong>:</p>
+<ul>
+<li>Competencia en comunicación lingüística: Al trabajar todas las destrezas (comprensión y producción oral y escrita) en lengua extranjera.</li>
+<li>Competencia digital: Uso de herramientas digitales para crear vídeos, códigos QR y presentaciones.</li>
+<li>Competencia personal, social y de aprender a aprender: Trabajo cooperativo, autorregulación, reflexión y exposición del trabajo.</li>
+<li>Competencia en conciencia y expresiones culturales: Valoración de distintas figuras relevantes y sus contribuciones culturales/profesionales.</li>
+<li>Competencia social y cívica: A través de la reflexión sobre el papel de hombres y mujeres en diferentes profesiones y su impacto en la sociedad.</li>
+<li>Competencia emprendedora: Al diseñar un producto final original, planificando y resolviendo problemas en equipo.</li>
+</ul>
+<p><strong>Competencias Específicas</strong> del Área de Inglés (5.º Primaria)</p>
+<ul>
+<li>Comprender, interpretar y valorar textos orales y escritos en lengua extranjera con actitud respetuosa y de cooperación.</li>
+<li>Producir textos orales y escritos de forma guiada en lengua extranjera, adecuados a cada situación comunicativa, con sentido, coherencia y corrección.</li>
+<li>Utilizar recursos y estrategias de aprendizaje, de forma cooperativa, autónoma y progresivamente eficaz.</li>
+<li>Valorar la lengua extranjera como medio de comunicación interpersonal, como vehículo de acceso al conocimiento y como herramienta para aprender a lo largo de la vida.</li>
+<li>Mostrar interés y respeto por las manifestaciones culturales de países donde se habla la lengua extranjera.</li>
+</ul>
+<p><strong>Saberes Básicos</strong></p>
+<ul>
+<li>Comunicación oral y escrita: Comprensión y producción de textos breves sobre experiencias pasadas (past simple).</li>
+<li>Funciones comunicativas: Hablar de personas y hechos del pasado; hacer preguntas y dar respuestas.</li>
+<li>Vocabulario: Ocupaciones y profesiones.</li>
+<li>Estructuras gramaticales: Past simple: afirmaciones, negaciones, preguntas. Verbos regulares e irregulares.</li>
+<li>Aspectos socioculturales y sociolingüísticos: Conocimiento de figuras destacadas de distintas culturas; visibilización de la diversidad de género en las profesiones.</li>
+<li>Estrategias de aprendizaje: Trabajo en equipo, uso de TIC, búsqueda guiada de información.</li>
+</ul>
+<p><strong>Criterios de Evaluación</strong></p>
+<ul>
+<li>1.1 Comprender el sentido global, las ideas principales y los detalles relevantes de textos orales breves y adaptados, emitidos en lengua estándar, sobre temas cotidianos y del entorno próximo.</li>
+<li>1.2 Comprender el sentido global y detalles relevantes de textos escritos breves y adaptados.</li>
+<li>2.1 Producir textos orales breves con estructura simple, utilizando el repertorio lingüístico básico, sobre experiencias pasadas y personas conocidas.</li>
+<li>2.2 Producir textos escritos breves, adecuados a la situación comunicativa, sobre biografías, ocupaciones y hechos del pasado.</li>
+<li>3.1 Aplicar estrategias básicas de planificación, revisión y autoevaluación en la elaboración de textos.</li>
+<li>3.2 Utilizar recursos digitales de forma guiada para apoyar la comprensión y producción de textos en lengua extranjera.</li>
+<li>4.1 Mostrar interés y respeto por el uso de la lengua extranjera y por las personas que la utilizan.</li>
+<li>5.1 Reconocer y valorar aspectos culturales relevantes de la vida y de figuras conocidas de otros países.<span style="color: #333333; font-size: 1.05em;"> </span></li>
+</ul>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Esta situación de aprendizaje contribuye especialmente al desarrollo de las siguientes<strong> competencias clave</strong>:</p>\n<ul>\n<li>Competencia en comunicación lingüística: Al trabajar todas las destrezas (comprensión y producción oral y escrita) en lengua extranjera.</li>\n<li>Competencia digital: Uso de herramientas digitales para crear vídeos, códigos QR y presentaciones.</li>\n<li>Competencia personal, social y de aprender a aprender: Trabajo cooperativo, autorregulación, reflexión y exposición del trabajo.</li>\n<li>Competencia en conciencia y expresiones culturales: Valoración de distintas figuras relevantes y sus contribuciones culturales/profesionales.</li>\n<li>Competencia social y cívica: A través de la reflexión sobre el papel de hombres y mujeres en diferentes profesiones y su impacto en la sociedad.</li>\n<li>Competencia emprendedora: Al diseñar un producto final original, planificando y resolviendo problemas en equipo.</li>\n</ul>\n<p><strong>Competencias Específicas</strong> del Área de Inglés (5.º Primaria)</p>\n<ul>\n<li>Comprender, interpretar y valorar textos orales y escritos en lengua extranjera con actitud respetuosa y de cooperación.</li>\n<li>Producir textos orales y escritos de forma guiada en lengua extranjera, adecuados a cada situación comunicativa, con sentido, coherencia y corrección.</li>\n<li>Utilizar recursos y estrategias de aprendizaje, de forma cooperativa, autónoma y progresivamente eficaz.</li>\n<li>Valorar la lengua extranjera como medio de comunicación interpersonal, como vehículo de acceso al conocimiento y como herramienta para aprender a lo largo de la vida.</li>\n<li>Mostrar interés y respeto por las manifestaciones culturales de países donde se habla la lengua extranjera.</li>\n</ul>\n<p><strong>Saberes Básicos</strong></p>\n<ul>\n<li>Comunicación oral y escrita: Comprensión y producción de textos breves sobre experiencias pasadas (past simple).</li>\n<li>Funciones comunicativas: Hablar de personas y hechos del pasado; hacer preguntas y dar respuestas.</li>\n<li>Vocabulario: Ocupaciones y profesiones.</li>\n<li>Estructuras gramaticales: Past simple: afirmaciones, negaciones, preguntas. Verbos regulares e irregulares.</li>\n<li>Aspectos socioculturales y sociolingüísticos: Conocimiento de figuras destacadas de distintas culturas; visibilización de la diversidad de género en las profesiones.</li>\n<li>Estrategias de aprendizaje: Trabajo en equipo, uso de TIC, búsqueda guiada de información.</li>\n</ul>\n<p><strong>Criterios de Evaluación</strong></p>\n<ul>\n<li>1.1 Comprender el sentido global, las ideas principales y los detalles relevantes de textos orales breves y adaptados, emitidos en lengua estándar, sobre temas cotidianos y del entorno próximo.</li>\n<li>1.2 Comprender el sentido global y detalles relevantes de textos escritos breves y adaptados.</li>\n<li>2.1 Producir textos orales breves con estructura simple, utilizando el repertorio lingüístico básico, sobre experiencias pasadas y personas conocidas.</li>\n<li>2.2 Producir textos escritos breves, adecuados a la situación comunicativa, sobre biografías, ocupaciones y hechos del pasado.</li>\n<li>3.1 Aplicar estrategias básicas de planificación, revisión y autoevaluación en la elaboración de textos.</li>\n<li>3.2 Utilizar recursos digitales de forma guiada para apoyar la comprensión y producción de textos en lengua extranjera.</li>\n<li>4.1 Mostrar interés y respeto por el uso de la lengua extranjera y por las personas que la utilizan.</li>\n<li>5.1 Reconocer y valorar aspectos culturales relevantes de la vida y de figuras conocidas de otros países.<span style=\"color: #333333; font-size: 1.05em;\"> </span></li>\n</ul>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo1uizj6-lh536zvjy</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Metodologías activas</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo1uizj6-lh536zvjy</odePageId>
+      <odeBlockId>block-mneixy0e-nvhafg880</odeBlockId>
+      <blockName>Metodologías</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo1uizj6-lh536zvjy</odePageId>
+          <odeBlockId>block-mneixy0e-nvhafg880</odeBlockId>
+          <odeIdeviceId>idevice-mneixy0e-4pu7vsr9p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Esta situación de aprendizaje se basa principalmente en el <strong>Aprendizaje Basado en Proyectos (ABP)</strong>, ya que todo el proceso gira en torno a la creación de un producto final real y funcional: un cartel colaborativo con códigos QR que enlazan a entrevistas grabadas en inglés.</p>
+<p>Además, se trabaja mediante <strong>aprendizaje cooperativo</strong>, ya que el alumnado organiza sus tareas en grupo, toma decisiones y crea conjuntamente el material, lo que favorece la inclusión y el desarrollo de habilidades sociales.</p>
+<p>También se promueve el <strong>uso guiado de las TIC</strong>, al grabar entrevistas y generar los códigos QR, fortaleciendo la competencia digital del alumnado.</p>
+<p>Finalmente, se integra la <strong>evaluación formativa y la autoevaluación</strong>, lo que permite al alumnado tomar conciencia de su propio proceso de aprendizaje y mejora.</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Esta situación de aprendizaje se basa principalmente en el <strong>Aprendizaje Basado en Proyectos (ABP)</strong>, ya que todo el proceso gira en torno a la creación de un producto final real y funcional: un cartel colaborativo con códigos QR que enlazan a entrevistas grabadas en inglés.</p>\n<p>Además, se trabaja mediante <strong>aprendizaje cooperativo</strong>, ya que el alumnado organiza sus tareas en grupo, toma decisiones y crea conjuntamente el material, lo que favorece la inclusión y el desarrollo de habilidades sociales.</p>\n<p>También se promueve el <strong>uso guiado de las TIC</strong>, al grabar entrevistas y generar los códigos QR, fortaleciendo la competencia digital del alumnado.</p>\n<p>Finalmente, se integra la <strong>evaluación formativa y la autoevaluación</strong>, lo que permite al alumnado tomar conciencia de su propio proceso de aprendizaje y mejora.</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo1uizj7-8bhacgxmn</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Vinculación con los proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo1uizj7-8bhacgxmn</odePageId>
+      <odeBlockId>block-mneixy0e-xek1bko1f</odeBlockId>
+      <blockName>Proyectos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo1uizj7-8bhacgxmn</odePageId>
+          <odeBlockId>block-mneixy0e-xek1bko1f</odeBlockId>
+          <odeIdeviceId>idevice-mneixy0e-vs6b39hyy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>El alumnado participa en el <strong>Programa de radio</strong> del centro, donde abordan temas como la igualdad de género en el ámbito laboral, visibilizando las contribuciones de mujeres y hombres en diversas profesiones. Esta actividad se integra en el <strong>PLEI</strong> (Proyecto Lingüístico de Educación Intercultural), promoviendo la expresión en diferentes idiomas y el respeto por la diversidad cultural.</p>
+<p>El <strong>Programa de salud y bienestar</strong> trabaja hábitos saludables con un enfoque en igualdad de género. El alumnado reflexiona sobre la equidad en el acceso a oportunidades laborales y la importancia de compartir responsabilidades en el ámbito familiar y profesional, alineado con los objetivos del <strong>PAD</strong> (Proyecto de Atención a la Diversidad) y el <strong>PDC</strong> (Plan de Convivencia).</p>
+<p>Ambos programas refuerzan el compromiso del centro con una educación inclusiva, equitativa y respetuosa, promoviendo una sociedad más justa.</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>El alumnado participa en el <strong>Programa de radio</strong> del centro, donde abordan temas como la igualdad de género en el ámbito laboral, visibilizando las contribuciones de mujeres y hombres en diversas profesiones. Esta actividad se integra en el <strong>PLEI</strong> (Proyecto Lingüístico de Educación Intercultural), promoviendo la expresión en diferentes idiomas y el respeto por la diversidad cultural.</p>\n<p>El <strong>Programa de salud y bienestar</strong> trabaja hábitos saludables con un enfoque en igualdad de género. El alumnado reflexiona sobre la equidad en el acceso a oportunidades laborales y la importancia de compartir responsabilidades en el ámbito familiar y profesional, alineado con los objetivos del <strong>PAD</strong> (Proyecto de Atención a la Diversidad) y el <strong>PDC</strong> (Plan de Convivencia).</p>\n<p>Ambos programas refuerzan el compromiso del centro con una educación inclusiva, equitativa y respetuosa, promoviendo una sociedad más justa.</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo1uizj7-uqtsiwdbs</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo1uizj7-uqtsiwdbs</odePageId>
+      <odeBlockId>block-mneixy0e-pjpcictxp</odeBlockId>
+      <blockName>Actividades complementarias</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo1uizj7-uqtsiwdbs</odePageId>
+          <odeBlockId>block-mneixy0e-pjpcictxp</odeBlockId>
+          <odeIdeviceId>idevice-mneixy0e-4fpbei55z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El curso de 5º participó en un taller propiciado por el ayuntamiento de Llanes sobre los prejuicios de encasillar a la gente en etiquetas que no corresponden. La ponente les hizo ver de una manera lúdica y activa la importancia de tratar bien a la gente y apreciar las diferencias.</p>
+<p>A través de esta SdA se pretende mostrar que los oficios tampoco tienen etiquetas, y la importancia de valorar todos los oficios. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mneixy0e-4fpbei55z","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>El curso de 5º participó en un taller propiciado por el ayuntamiento de Llanes sobre los prejuicios de encasillar a la gente en etiquetas que no corresponden. La ponente les hizo ver de una manera lúdica y activa la importancia de tratar bien a la gente y apreciar las diferencias.</p>\n<p>A través de esta SdA se pretende mostrar que los oficios tampoco tienen etiquetas, y la importancia de valorar todos los oficios. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo1uizj7-tcvbecgtm</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descarga este eXe</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descarga este eXe</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descarga este eXe</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo1uizj7-tcvbecgtm</odePageId>
+      <odeBlockId>block-mneixy0e-qzc7ytn91</odeBlockId>
+      <blockName>Atribución</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo1uizj7-tcvbecgtm</odePageId>
+          <odeBlockId>block-mneixy0e-qzc7ytn91</odeBlockId>
+          <odeIdeviceId>idevice-mneixy0e-irc12qp14</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este documento está licenciado como Creative Commons: Reconocimiento - compartir igual 4.0.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mneixy0e-irc12qp14","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>Este documento está licenciado como Creative Commons: Reconocimiento - compartir igual 4.0.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mo1uizj7-tcvbecgtm</odePageId>
+      <odeBlockId>block-mneixy0e-agq95phk1</odeBlockId>
+      <blockName>Descargar archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo1uizj7-tcvbecgtm</odePageId>
+          <odeBlockId>block-mneixy0e-agq95phk1</odeBlockId>
+          <odeIdeviceId>idevice-mneixy0e-qj10knee7</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Inglés real</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">-</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license"><a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license" class="cc cc-by-sa"><span></span>Creative Commons BY-SA 4.0</a></span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
